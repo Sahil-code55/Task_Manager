@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Today's Hustle</title>
+    <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+    <link rel="stylesheet" href="style.css">
+    <main>
+        <div class="main-top">
+             <div class="main-top-left">
+               <h1> Today's Hustle <i class="ri-bar-chart-line"></i></h1>
+               <p>Organize your daily hustle and boost you Morale</p>
+             </div>
+             <div class="main-top-right">
+             <button id="clearallbutton"><i class="ri-delete-bin-line"></i>  Clear all Task</button>
+             </div>
+        </div>
+        <form action="">
+           <input type="text" placeholder="what is your today hustle ?">
+           <div class="prioritybox">
+           <label for="priority">Priority :</label>
+           <select  id="priority">
+            <option value=""></option>
+            <option value="low"> Low</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+           </select> </div>
+           <div class="datetimebox">
+            <label for="date">Date & Time :</label>
+            <input type="date"  id="date">
+           </div>
+           <button id="submitbtn">Add Task   <i class="plus-icon ri-add-large-line"></i></button>
+        </form>
+        <section class="task-container">
+        <div class="navbar">
+         
+        </div>
+        <div class="task">
+         
+        </div>
+        </section>
+    </main>
+</head>
+<body>
+
+
+
+
+
+
+    <script src="Script.js"></script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+@font-face {
+    font-family: heading;
+    src: url(./fonts/Ikaros.otf);
+}
+*{
+margin: 0;
+padding:0;
+box-sizing: border-box;
+font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+    
+html,
+body {
+width: 100%;
+height: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color: #FFFFFF;
+    padding: 20px 40px;
+}
+
+
+/*  ------------main-top----------- */
+.main-top{
+    display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 5px 0px;
+
+
+}
+.main-top-left i {
+    border: none;
+    color: white;
+    background-color: #9884EF;
+    padding: 3px;
+    border-radius: 5px;
+}
+.main-top-left h1{
+   font-family: heading;
+}
+.main-top p{
+    color: #777C8D;
+}
+.main-top-right button{
+    border: 2.5px solid #B3A6F1;
+    padding : 10px 20px;
+    font-size:19px;
+    border-radius: 10px;
+    background-color: transparent;
+    color: #5841E0;
+}
+.main-top-right button:hover{
+    transform: scale(0.95);
+}
+
+/* ---------------nav---------- */
+form{
+    width: 100%;
+    height: 16%;
+    background-color: #f6f6fa;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #e8e9ef;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+form button{
+    padding: 13px 24px;border-radius: 8px;
+    border: none;
+    font-size: 19px;
+    background-color: #6449eb;
+    color: white;
+}
+form button:hover{
+transform: scale(0.95);
+}
+form .plus-icon{
+    margin-left: 12px;
+}
+form label{
+    font-size: 19px;
+    color: rgb(85, 84, 84);
+    font-weight: 600;
+}
+form input{
+    width: 35%;
+    height: 40%;
+    padding: 0px 30px;
+    font-size: 19px;
+    border-radius: 10px;
+    border: 3px solid #9a8be69a ;
+    outline:none;
+}
+.prioritybox{
+   
+    height: 40%;
+    width: 16%;
+    border-radius: 10px;
+}
+.prioritybox select{
+    height: 100%;
+    width: 69%;
+    font-size: 19px;
+    border-radius: 10px;
+    padding: 0px 12px;
+  border: 1px solid #e8e9ef;
+    outline: none;
+}
+
+.datetimebox{
+   
+    height: 40%;
+    width: 19%;
+     border-radius: 10px; 
+}
+.datetimebox input{
+    height: 100%;
+    width: 60%;
+    font-size: 19px;
+    border-radius: 10px;
+    padding: 0px 10px;
+   border: 1px solid #e8e9ef;
+    outline: none;
+}
+
+/* -------------task-container---- */
+
+.task-container{
+    height: 70%;
+    width: 100% ;
+    background-color: #f6f6fa;
+    border-radius: 10px;
+    border: 1px solid #e8e9ef;
+}
+
+.task-container .navbar{
+   
+    width: 100%;
+    height: 13%;
+    background-color: #f6f6fa;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #e2e3e9;
+    justify-content: space-around;
+    
+}
+
+/* ---------------task--------- */
+
+.task-container .task{
+    height: 100%;
+    background-color: #f6f6fa;
+     border: 1px solid #e2e3e9;
+     border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+    padding:2px 15px;
+    }
+
+.task .taskcard{
+    width: 100%; 
+    height: 16%;
+    background-color: white; 
+    border-radius: 10px;
+    border: 2px solid #eaebec;  
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:20px 30px;
+}
+
+.taskcard .taskleft {
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 25px;
+}
+
+.taskleft #checkbox[type = "checkbox"] {
+    transform: scale(1.9);
+}
+
+
+.taskleft-lefttext h3{
+    font-size: 23px;
+    margin-top: 3px;
+}
+.taskleft-lefttext .lefttext-bottom button{
+    margin-left: 15px;
+    padding: 5px 15px;
+    border-radius:20px;
+    font-size: 15px;
+   
+    font-weight: 500;
+}
+
+.taskcard .taskright button{
+    padding:8px 15px;
+    font-size: 25px;
+    border-radius: 15px;
+   
+}
+
+
+.taskcard .taskright  #deletebtn{
+     background-color: #FDECED;
+    color: #F83734;
+    border: 2px solid #fad7ce;
+
+}
+.taskcard .taskright  #editbtn{
+     background-color: #e6e6fd;
+    color: #4D3AE3;
+    border: 2px solid #d1cbff;
+    margin-right:8px;
+
+}
+
+button:hover{
+    transform: scale(0.90);
+
+}
+
+.low{
+    background-color: #e8f8ec;
+    color: #367c52;
+    border: 2px solid #b3facc;
+}
+
+.medium{
+    background-color: #FEF2E5;
+    color: #F68546;
+    border: 2px solid #fed7aa;
+}
+
+.hard{
+    border: 2px solid #fad7ce;
+    background-color:#FEEFEE;
+    color: #F83734;
+}
