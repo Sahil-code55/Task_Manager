@@ -4,11 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Today's Hustle</title>
-    <link
+<link
   href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
   rel="stylesheet"
 />
     <link rel="stylesheet" href="style.css">
+ </head>
+<body>
+
     <main>
         <div class="main-top">
              <div class="main-top-left">
@@ -22,7 +25,7 @@
         <form action="">
            <input type="text" placeholder="what is your today hustle ?">
            <div class="prioritybox">
-           <label for="priority">Priority :</label>
+           <label for="priority">Priority:</label>
            <select  id="priority">
             <option value=""></option>
             <option value="low"> Low</option>
@@ -37,21 +40,22 @@
         </form>
         <section class="task-container">
         <div class="navbar">
-         
+            <div class="task_nav_btn">
+         <button id="nav-all"><i  class="ri-list-unordered"></i> All</button>
+         <button id="nav-incomplete"><i class="ri-progress-6-line"></i>  Incomplete</button>
+         <button id="nav-complete"><i class="ri-check-fill"></i>  Completed</button>
+            </div>
+
+        <input type="text"  id="task-searchbar"
+        placeholder="Search task....">
         </div>
         <div class="task">
          
         </div>
         </section>
     </main>
-</head>
-<body>
-
-
-
-
-
 
     <script src="Script.js"></script>
 </body>
 </html>
+

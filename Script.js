@@ -6,6 +6,9 @@ let tasksbox = document.querySelector(".task")
 let clearbtn = document.querySelector("#clearallbutton")
 let count = document.querySelector("#count")
 let submit =  document.querySelector("#submitbtn")
+let NavAllBtn = document.querySelector("#nav-all")
+let NavAllIncomplete = document.querySelector("#nav-incomplete")
+let NavAllComplete = document.querySelector("#nav-complete")
 
 
 
@@ -88,5 +91,9 @@ ui();
 clearbtn.addEventListener("click",()=>{
     taskListArray = [];
     ui();
+})
+
+NavAllBtn.addEventListener("click",function(){
+    NavAllBtn.classList.toggle("active")
 })
 
