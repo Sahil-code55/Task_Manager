@@ -34,7 +34,7 @@ padding: 5px 0px;
 .main-top-left i {
     border: none;
     color: white;
-    background-color: #9884EF;
+    background-color: #6449EB;
     padding: 3px;
     border-radius: 5px;
 }
@@ -221,14 +221,16 @@ justify-content: center;
 gap: 25px;
 }
 
-.taskleft #checkbox[type = "checkbox"] {
+.taskleft #checkboxTrigger[type="checkbox"] {
     transform: scale(1.9);
 }
+
 
 
 .taskleft-lefttext h3{
     font-size: 23px;
     margin-top: 3px;
+    font-weight: 500 ;
 }
 .taskleft-lefttext .lefttext-bottom button{
     margin-left: 15px;

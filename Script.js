@@ -10,6 +10,8 @@ let NavAllBtn = document.querySelector("#nav-all")
 let NavAllIncomplete = document.querySelector("#nav-incomplete")
 let NavAllComplete = document.querySelector("#nav-complete")
 
+let checkbox = document.querySelector("#checkbox")
+
 
 
 
@@ -22,7 +24,7 @@ let ui = ()=>{
     taskListArray.forEach((elem ,index)=>{
 tasksbox.innerHTML +=`<div class="taskcard">
            <div class="taskleft">
-            <input type="checkbox" name="" id="checkbox">
+            <input type="checkbox"  id="checkbox">
             <div class="taskleft-lefttext">
                 <h3>${elem.task}</h3>
                 <div class="lefttext-bottom">
@@ -54,6 +56,7 @@ if(task.trim() ===""|| level ==="" || dateTime === ""){
 return;
 }
 
+// edit button
 let obj ={
     task,
     level,
@@ -71,29 +74,52 @@ ui()
 form.reset()
 });
 
-
+// edit task button
 const editTask =(taskvalue)=>{
 let material = taskListArray.find((elem)=>{ return elem.task === taskvalue});
 editIndex = taskListArray.findIndex((elem)=>{ return elem.task === taskvalue}); 
     form[0].value = material.task;
     form[1].value = material.level;
     form[2].value = material.dateTime;
-
   submit.textContent = "Save Changes"  
-
-
 }
+
+// delete button
 const deleteTask =(index)=>{
  taskListArray.splice(index,1);
 ui();
 }
-
+// clear button
 clearbtn.addEventListener("click",()=>{
     taskListArray = [];
     ui();
 })
 
+
+
+
+
+
+
+
+
+
+
 NavAllBtn.addEventListener("click",function(){
     NavAllBtn.classList.toggle("active")
+});
+
+NavAllComplete.addEventListener("click",function(){
+    NavAllComplete.classList.toggle("active")
+});
+
+NavAllIncomplete.addEventListener("click",function(){
+    NavAllIncomplete.classList.toggle("active")
+});
+
+checkbox.addEventListener("click",function(e){
+console.log(e.target);
+
 })
 
+console.log(taskListArray)
